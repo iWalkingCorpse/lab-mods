@@ -1,0 +1,4 @@
+{
+  "description": "lab-mods hooks module",
+  "modules": ["./register.ts"]
+}

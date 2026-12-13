@@ -1,0 +1,7 @@
+{
+  "name": "lab-mods",
+  "version": "1.0.0",
+  "description": "Claude Code mods for a homelab: a change gate for homelab MCP servers, lab context on demand, a health status line, a local-model tool, and a Docker volume guard",
+  "author": { "name": "Joe Rice-Jones" },
+  "license": "MIT"
+}
